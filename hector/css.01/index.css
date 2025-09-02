@@ -1,0 +1,36 @@
+body{
+    padding-top: 42px;
+}
+
+h1{
+    text-align: center; 
+    color: steelblue;
+}
+
+h2{
+    color: steelblue;
+    text-align: center;
+}
+
+.p1{
+    color:  black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}   
+
+#p3{
+    color: aliceblue;
+}
+
+.button{
+    text-align: center;
+    padding-top: 200px;
+}
+
+input{
+    height: 40px;
+    width: 90px;
+    background-color: rgb(2, 34, 71);
+    color: aliceblue;
+    border-radius: 20px;
+    border-color: aliceblue;
+}
